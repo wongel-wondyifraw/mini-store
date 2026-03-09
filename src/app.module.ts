@@ -3,7 +3,7 @@ import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { CustomersModule } from './customers/customers.module';
 import { ItemsModule } from './items/items.module';
-import { CatagoriesModule } from './catagories/catagories.module';
+import { CategoriesModule } from './catagories/catagories.module';
 
 
 
@@ -30,7 +30,7 @@ import { CatagoriesModule } from './catagories/catagories.module';
 
     CustomersModule,
     ItemsModule,
-    CatagoriesModule,
+    CategoriesModule,
 
    
 
