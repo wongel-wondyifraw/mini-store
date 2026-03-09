@@ -29,9 +29,7 @@ import { CatagoriesModule } from './catagories/catagories.module';
       inject: [ConfigService],}),
 
     CustomersModule,
-
     ItemsModule,
-
     CatagoriesModule,
 
    
