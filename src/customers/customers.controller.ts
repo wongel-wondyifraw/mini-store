@@ -1,4 +1,4 @@
-import { Controller, Get, Param, Patch, Post, Delete } from '@nestjs/common';
+import { Controller, Get, Param, Patch, Post, Delete,Options } from '@nestjs/common';
 
 @Controller('customers')
 export class CustomersController {
@@ -25,5 +25,6 @@ export class CustomersController {
     remove(@Param('id') id: number) {
         return `This action removes customer with ID: ${id}`;
     }
+
 
 }
