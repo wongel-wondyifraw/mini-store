@@ -6,8 +6,6 @@ import { ItemsModule } from './items/items.module';
 import { CategoriesModule } from './catagories/catagories.module';
 
 
-
-
 @Module({
   imports: [
     ConfigModule.forRoot({
