@@ -4,6 +4,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { CustomersModule } from './customers/customers.module';
 import { ItemsModule } from './items/items.module';
 import { CategoriesModule } from './catagories/catagories.module';
+import { UploadModule } from './upload/upload.module';
 
 
 @Module({
